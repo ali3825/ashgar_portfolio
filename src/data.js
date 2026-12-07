@@ -67,7 +67,7 @@ export const projects = [
     when: "2026",
     github: "https://github.com/ali3825/seatsure",
     live: "https://seatsure-wkdc.onrender.com/",
-    image: "public/seat metrix.png",
+    image: "projects/seat metrix.png",
     overview:
       "SeatSure lets students pick and book seats for events in real time, while organisers manage events and admins oversee the platform. Bookings are confirmed with QR-based entry, and seat availability stays in sync across every open browser.",
     problem:
@@ -93,7 +93,7 @@ export const projects = [
       "Live seat maps with **no polling and no page reloads**, plus an automatic waitlist.",
       "**12 secured endpoints** where no role can reach another role's routes.",
     ],
-    screenshots: [{ src: "public/booking_ticket.png", caption: "QR - Ticket " }],
+    screenshots: [{ src: "projects/booking_ticket.png", caption: "QR - Ticket " }],
   },
   {
     slug: "project-four",
@@ -138,8 +138,8 @@ export const projects = [
       "Known limits are listed openly: no user accounts or automated tests yet. Next steps are login, per-user history, export to `.txt` and `.docx`, tests and Docker.",
     ],
     screenshots: [
-      { src: "public/projects/live_transcribe.png", caption: "Live transcribe page" },
-      { src: "public/projects/history.png", caption: "History page" },
+      { src: "projects/live_transcribe.png", caption: "Live transcribe page" },
+      { src: "projects/history.png", caption: "History page" },
     ],
   },
   // {
@@ -193,7 +193,7 @@ export const projects = [
     when: "2025", // TODO: confirm the date
     github: "https://github.com/ali3825/travelgo",
     live: "https://travelgo-o5w2.onrender.com/", 
-    image: "public/projects/travelGo.png",
+    image: "projects/travelGo.png",
     overview:
       "TravelGo is a server-rendered property booking platform where users browse 40+ listings, read and write reviews, and see each property on an interactive map. It is built with the MVC pattern and deployed on Render.",
     problem:
@@ -230,7 +230,7 @@ export const projects = [
     when: "2026", // TODO: add the date
     github: "https://github.com/ali3825/smart-traffic-managemen",
     // live: "",
-    image: "public/projects/traffic.png",
+    image: "projects/traffic.png",
     // overview: "TODO: two or three sentences on what this project does.",
     // problem: "TODO: the problem this project addresses.",
     // role: ["TODO: what you built."],
@@ -238,7 +238,7 @@ export const projects = [
     // challenges: ["TODO: a challenge you solved."],
     // results: ["TODO: the outcome."],
     screenshots: [
-       { src: "public/projects/optimised_route.png", caption: "Optimised_route" },
+       { src: "projects/optimised_route.png", caption: "Optimised_route" },
       ],
   },
 ];
