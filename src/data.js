@@ -29,7 +29,7 @@ export const profile = {
   email: "ashgarali3825@gmail.com",
   phone: "+91 9065394364",
   resume: "resume.pdf", // place your resume.pdf inside /public
-  portrait: "portrait.jpeg", // place your photo inside /public
+  portrait: "projects/portrait.jpeg", // place your photo inside /public
   available: true,
   availableText: "Open to Frontend, Full-Stack and SDE roles",
   socials: {
